@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Камчатка Туры — незабываемые путешествия</title>
+  <meta name="description" content="Авторские туры на Камчатку: вулканы, гейзеры, океан, медведи. Маршруты, галерея и онлайн-заявка." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">
+        <span class="logo__icon">🌋</span>
+        <span class="logo__text">Камчатка<em>Туры</em></span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link">Главная</a></li>
+          <li><a href="#tours" class="nav__link">Туры</a></li>
+          <li><a href="#gallery" class="nav__link">Галерея</a></li>
+          <li><a href="#advantages" class="nav__link">О нас</a></li>
+          <li><a href="#booking" class="nav__link">Заявка</a></li>
+        </ul>
+      </nav>
+
+      <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__subtitle">Авторские путешествия</p>
+          <h1 class="hero__title">Откройте для себя <span>Камчатку</span></h1>
+          <p class="hero__text">
+            Вулканы и гейзеры, Тихий океан и бурые медведи — мы покажем вам
+            настоящую Камчатку. Маршруты для новичков и опытных путешественников.
+          </p>
+          <div class="hero__actions">
+            <a href="#tours" class="btn btn--primary">Выбрать тур</a>
+            <a href="#booking" class="btn btn--ghost">Оставить заявку</a>
+          </div>
+        </div>
+
+        <div class="hero__image">
+          <img src="img/hero-kamchatka.jpg" alt="Вулканы Камчатки на закате" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TOURS / SLIDER ================= -->
+    <section class="tours section" id="tours">
+      <div class="container">
+        <h2 class="section__title">Наши туры</h2>
+        <p class="section__subtitle">Листайте слайдер и выбирайте маршрут по душе</p>
+
+        <div class="slider" id="slider">
+          <button class="slider__btn slider__btn--prev" id="prevBtn" aria-label="Предыдущий тур">
+            &#10094;
+          </button>
+
+          <div class="slider__viewport">
+            <div class="slider__track" id="sliderTrack">
+              <!-- Слайд 1 -->
+              <article class="tour-card">
+                <div class="tour-card__image">
+                  <img src="img/valley-geysers.jpg" alt="Долина гейзеров" />
+                </div>
+                <div class="tour-card__body">
+                  <h3 class="tour-card__title">Долина гейзеров</h3>
+                  <p class="tour-card__desc">
+                    Вертолётная экскурсия в одно из самых удивительных мест планеты.
+                  </p>
+                  <p class="tour-card__price">от <strong>45 000 ₽</strong> / чел.</p>
+                </div>
+              </article>
+
+              <!-- Слайд 2 -->
+              <article class="tour-card">
+                <div class="tour-card__image">
+                  <img src="img/mutnovsky-volcano.jpg" alt="Вулкан Мутновский" />
+                </div>
+                <div class="tour-card__body">
+                  <h3 class="tour-card__title">Вулкан Мутновский</h3>
+                  <p class="tour-card__desc">
+                    Поход к кратеру действующего вулкана с фумаролами и водопадами.
+                  </p>
+                  <p class="tour-card__price">от <strong>18 000 ₽</strong> / чел.</p>
+                </div>
+              </article>
+
+              <!-- Слайд 3 -->
+              <article class="tour-card">
+                <div class="tour-card__image">
+                  <img src="img/russkaya-bay.jpg" alt="Бухта Русская" />
+                </div>
+                <div class="tour-card__body">
+                  <h3 class="tour-card__title">Бухта Русская</h3>
+                  <p class="tour-card__desc">
+                    Морская прогулка по Тихому океану с видом на скалы и тюленей.
+                  </p>
+                  <p class="tour-card__price">от <strong>12 000 ₽</strong> / чел.</p>
+                </div>
+              </article>
+
+              <!-- Слайд 4 -->
+              <article class="tour-card">
+                <div class="tour-card__image">
+                  <img src="img/kuril-lake.jpg" alt="Курильское озеро" />
+                </div>
+                <div class="tour-card__body">
+                  <h3 class="tour-card__title">Курильское озеро</h3>
+                  <p class="tour-card__desc">
+                    Наблюдение за бурыми медведями в их естественной среде обитания.
+                  </p>
+                  <p class="tour-card__price">от <strong>38 000 ₽</strong> / чел.</p>
+                </div>
+              </article>
+
+              <!-- Слайд 5 -->
+              <article class="tour-card">
+                <div class="tour-card__image">
+                  <img src="img/winter-kamchatka.jpg" alt="Зимняя Камчатка" />
+                </div>
+                <div class="tour-card__body">
+                  <h3 class="tour-card__title">Зимняя Камчатка</h3>
+                  <p class="tour-card__desc">
+                    Снегоходный тур по заснеженным вулканам и горячим источникам.
+                  </p>
+                  <p class="tour-card__price">от <strong>25 000 ₽</strong> / чел.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <button class="slider__btn slider__btn--next" id="nextBtn" aria-label="Следующий тур">
+            &#10095;
+          </button>
+        </div>
+
+        <div class="slider__dots" id="sliderDots" aria-label="Навигация по слайдам"></div>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <h2 class="section__title">Галерея</h2>
+        <p class="section__subtitle">Красоты Камчатки глазами наших путешественников</p>
+
+        <div class="gallery__grid">
+          <figure class="gallery__item">
+            <img src="img/gallery-mountains.jpg" alt="Горные хребты Камчатки" />
+            <figcaption>Горные хребты</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="img/gallery-volcano.jpg" alt="Действующий вулкан" />
+            <figcaption>Действующие вулканы</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="img/gallery-ocean.jpg" alt="Тихий океан" />
+            <figcaption>Тихий океан</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="img/gallery-bears.jpg" alt="Бурый медведь" />
+            <figcaption>Бурые медведи</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="img/gallery-winter.jpg" alt="Зимние маршруты" />
+            <figcaption>Зимние маршруты</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <img src="img/gallery-sunset.jpg" alt="Закат над вулканами" />
+            <figcaption>Закаты над вулканами</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ADVANTAGES ================= -->
+    <section class="advantages section" id="advantages">
+      <div class="container">
+        <h2 class="section__title">Почему с нами</h2>
+        <p class="section__subtitle">Мы делаем путешествия безопасными и запоминающимися</p>
+
+        <div class="advantages__grid">
+          <article class="advantage">
+            <span class="advantage__icon">🧭</span>
+            <h3 class="advantage__title">Опытные гиды</h3>
+            <p class="advantage__text">Местные проводники, которые знают каждый уголок края.</p>
+          </article>
+
+          <article class="advantage">
+            <span class="advantage__icon">🛡️</span>
+            <h3 class="advantage__title">Безопасность</h3>
+            <p class="advantage__text">Страховка, проверенное снаряжение и спутниковая связь.</p>
+          </article>
+
+          <article class="advantage">
+            <span class="advantage__icon">🍲</span>
+            <h3 class="advantage__title">Полный пансион</h3>
+            <p class="advantage__text">Проживание, питание и трансфер уже включены в стоимость.</p>
+          </article>
+
+          <article class="advantage">
+            <span class="advantage__icon">📷</span>
+            <h3 class="advantage__title">Фотограф</h3>
+            <p class="advantage__text">Профессиональные снимки вашего путешествия в подарок.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BOOKING FORM ================= -->
+    <section class="booking section" id="booking">
+      <div class="container">
+        <h2 class="section__title">Оставить заявку</h2>
+        <p class="section__subtitle">Оставьте контакты — менеджер свяжется с вами в течение дня</p>
+
+        <form class="form" id="bookingForm" novalidate>
+          <div class="form__row">
+            <label class="form__field">
+              <span class="form__label">Ваше имя</span>
+              <input type="text" name="name" id="name" placeholder="Иван Иванов" required />
+            </label>
+
+            <label class="form__field">
+              <span class="form__label">Телефон</span>
+              <input type="tel" name="phone" id="phone" placeholder="+7 (900) 000-00-00" required />
+            </label>
+          </div>
+
+          <label class="form__field">
+            <span class="form__label">Выберите тур</span>
+            <select name="tour" id="tour">
+              <option value="">— выберите тур —</option>
+              <option value="gayzery">Долина гейзеров</option>
+              <option value="mutnovsky">Вулкан Мутновский</option>
+              <option value="russkaya">Бухта Русская</option>
+              <option value="kuril">Курильское озеро</option>
+              <option value="winter">Зимняя Камчатка</option>
+            </select>
+          </label>
+
+          <label class="form__field">
+            <span class="form__label">Комментарий (необязательно)</span>
+            <textarea name="comment" id="comment" rows="4" placeholder="Количество человек, даты поездки..."></textarea>
+          </label>
+
+          <button type="submit" class="btn btn--primary btn--wide">Отправить заявку</button>
+
+          <p class="form__message" id="formMessage" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" id="contacts">
+    <div class="container footer__inner">
+      <div class="footer__col">
+        <a href="#" class="logo logo--footer">
+          <span class="logo__icon">🌋</span>
+          <span class="logo__text">Камчатка<em>Туры</em></span>
+        </a>
+        <p class="footer__text">Авторские туры по Камчатке с 2026 года.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Контакты</h4>
+        <ul class="footer__list">
+          <li>📍 г. Улан-Удэ, Геологическая д. 28</li>
+          <li>📞 <a href="tel:+79000000000">+7 (900) 000-00-00</a></li>
+          <li>✉️ <a href="qiloneee@gmail.com">qiloneee@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__title">Мы в соцсетях</h4>
+        <ul class="footer__social">
+          <li><a href="#" aria-label="ВКонтакте">VK</a></li>
+          <li><a href="#" aria-label="Telegram">TG</a></li>
+          <li><a href="#" aria-label="Instagram">IG</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>© <span id="year"></span> КамчаткаТуры.</p>
+    </div>
+  </footer>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script src="js/script.js"></script>
+</body>
+</html>
